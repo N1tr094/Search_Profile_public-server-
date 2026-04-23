@@ -1,0 +1,42 @@
+.Card {
+  margin: auto;
+  width: 400px;
+  height: 600px;
+  background-color: #9da1aa;
+  padding: 20px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  color: black;
+}
+.Avatar {
+  width: 400px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Photo{
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #6699cc;
+}
+.Name_text{
+  margin-top: 2px;
+  margin-bottom: 20px;
+}
+.underava{
+  margin: auto;
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+}
+.bio_ava{
+  display: flex;
+  gap: 3px;
+  margin-top: -20px;
+  margin-bottom: 20px;
+}
